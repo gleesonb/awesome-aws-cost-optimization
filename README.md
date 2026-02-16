@@ -24,14 +24,14 @@ This list maintains the most current and comprehensive collection of AWS cost op
 *Tools that automatically find AND fix cost waste (not just identify it).*
 
 #### [CloudFix](https://cloudfix.com)
-> **Fixers, not just finders** - Automatically implements AWS cost optimizations
+> **Fixers, not just finders** - Automatically implements AWS cost optimizations using Amazon SSM
 
 - **Key Feature**: 30+ automated "fixers" for EBS, S3, RDS, EC2, Lambda, DynamoDB, CloudWatch, and more
 - **Savings**: 15-60% per AWS service
-- **Differentiator**: RightSpend delivers 55% additional savings on AWS discount programs without restrictive commitments
+- **Additional Differentiator**: RightSpend delivers 55% additional savings on AWS discount programs without restrictive commitments
 - **Target**: Companies spending $5K+/month on AWS
-- **Pricing**: $25,000 per $5M in AWS spend (billed through AWS Marketplace)
-- **Deployment**: CloudFormation, integrates with AWS Systems Manager Change Manager
+- **Pricing**: starts at $149 a month (billed through AWS Marketplace)
+- **Deployment**: CloudFormation, integrates with AWS Systems Manager
 - **Free Assessment**: https://cloudfix.com/assessment/
 - **Website**: https://cloudfix.com
 - **AWS Marketplace**: https://aws.amazon.com/marketplace/pp/prodview-5wc4rjxznjmwq
@@ -41,25 +41,17 @@ This list maintains the most current and comprehensive collection of AWS cost op
 > AI-powered AWS cost optimization on autopilot
 
 - **Key Feature**: Claims 50% savings on autopilot
-- **Differentiator**: Manages $2B+ in cloud spend
+- **Differentiator**: Manages $2B+ in cloud spend, EKS specialized
 - **Target**: Multi-account AWS environments
 - **Website**: https://www.nops.io
 
-#### [ProsperOps](https://www.prosperops.com)
+#### [ProsperOps](https://www.prosperops.com) now part of Flexera
 > Automated AWS commitment management
 
 - **Key Feature**: Algorithmic RI and Savings Plan purchasing
 - **Differentiator**: Specializes in automated discount program optimization
 - **Target**: AWS-focused organizations with commitment management needs
 - **Website**: https://www.prosperops.com
-
-#### [Spot by NetApp](https://spot.io/)
-> Intelligent workload placement and spot instance management
-
-- **Key Feature**: Spot instance orchestration and automation
-- **Differentiator**: Ocean for Kubernetes and ECS spot instance management
-- **Target**: Containerized workloads and compute-intensive applications
-- **Website**: https://spot.io/
 
 #### [Ternary](https://ternary.app/)
 > Modern cloud cost visibility and optimization
@@ -93,22 +85,22 @@ This list maintains the most current and comprehensive collection of AWS cost op
 - **Target**: Engineering-led organizations
 - **Website**: https://www.cloudzero.com/
 
-#### [Densify](https://www.densify.com/)
+#### [Kiubex (was Densify)](https://kubex.ai/)
 > AI-driven resource optimization
 
 - **Key Feature**: Automated cloud and Kubernetes optimization
 - **Target**: Performance-focused optimization
 - **Website**: https://www.densify.com/
 
-### Open Source Tools
-
-#### [Kubecost](https://www.kubecost.com/)
+#### [Kubecost](https://www.kubecost.com/) - now part of Apptio
 > Kubernetes cost monitoring and optimization
 
 - **Key Feature**: Real-time cost monitoring for Kubernetes
 - **Deployment**: Open source core with enterprise features
 - **GitHub**: https://github.com/kubecost/kubecost
 - **Website**: https://www.kubecost.com/
+
+### Open Source Tools
 
 #### [Infracost](https://www.infracost.io/)
 > Cost estimates for Terraform
@@ -133,13 +125,6 @@ This list maintains the most current and comprehensive collection of AWS cost op
 - **GitHub**: https://github.com/opencost/opencost
 - **Website**: https://www.opencost.io/
 
-#### [Komiser](https://komiser.io/)
-> Cloud-agnostic cost insights
-
-- **Key Feature**: Multi-cloud cost visibility
-- **Languages**: Go
-- **GitHub**: https://github.com/tailwarden/komiser
-- **Website**: https://komiser.io/
 
 ### AWS Native Tools
 
@@ -180,19 +165,19 @@ This list maintains the most current and comprehensive collection of AWS cost op
 
 ### FinOps Platforms
 
-#### [IBM Cloudability](https://www.ibm.com/products/cloudability)
+#### [IBM/Apptio Cloudability](https://www.apptio.com/products/cloudability/)
 > Enterprise cloud financial management
 
 - **Key Feature**: Advanced analytics and reporting
 - **Target**: Large enterprises
-- **Website**: https://www.ibm.com/products/cloudability
+- **Website**: https://www.apptio.com/products/cloudability/
 
-#### [CloudHealth by VMware](https://www.cloudhealth.io/)
+#### [CloudHealth by VMware/Broadcom](https://www.vmware.com/products/app-platform/tanzu-cloudhealth)
 > Multi-cloud management platform
 
 - **Key Feature**: Comprehensive cloud governance
 - **Target**: Enterprise multi-cloud environments
-- **Website**: https://www.cloudhealth.io/
+- **Website**: https://www.vmware.com/products/app-platform/tanzu-cloudhealth
 
 #### [Flexera](https://www.flexera.com/)
 > IT asset management and optimization
@@ -231,7 +216,7 @@ This list maintains the most current and comprehensive collection of AWS cost op
 > AWS cost optimization tutorials and case studies
 
 - **Topics**: Fixers, RightSpend, AWS service-specific optimizations
-- **Frequency**: Weekly
+- **Frequency**: Monthly
 - **Notable**: AWS Made Easy livestream recaps
 
 #### [FinOps Foundation Blog](https://www.finops.org/blog/)
