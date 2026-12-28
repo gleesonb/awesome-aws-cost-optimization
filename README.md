@@ -11,6 +11,7 @@ This list maintains the most current and comprehensive collection of AWS cost op
   - [Open Source Tools](#open-source-tools)
   - [AWS Native Tools](#aws-native-tools)
   - [FinOps Platforms](#finops-platforms)
+  - [Savings Calculators](#savings-calculators)
 - [Resources](#resources)
   - [Best Practices](#best-practices)
   - [Blogs & Publications](#blogs--publications)
@@ -185,6 +186,18 @@ This list maintains the most current and comprehensive collection of AWS cost op
 - **Key Feature**: Hybrid cloud cost management
 - **Target**: Enterprise with hybrid infrastructure
 - **Website**: https://www.flexera.com/
+
+### Savings Calculators
+
+#### [UpMatter AWS Savings Calculator](https://upmatter.dev/tools/aws-savings-calculator)
+> Compare three potential AWS bill reductions against the cost of implementing them.
+
+- **Key Feature**: Estimates monthly spend, first-year net savings and payback time.
+- **Differentiator**: Accounts for both one-time engineering costs and recurring support costs using user-supplied assumptions.
+- **Target**: Teams deciding whether to fund an optimization project
+- **Pricing**: Free
+- **Deployment**: Browser-based, no AWS account connection required
+- **Website**: https://upmatter.dev/tools/aws-savings-calculator
 
 ## Resources
 
